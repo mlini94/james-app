@@ -1,0 +1,86 @@
+{
+ "oesterreich": {
+  "stand": "17.12.2026",
+  "quelle": "PolitPro-Wahltrend",
+  "skala": 40,
+  "eintraege": [
+   {
+    "partei": "FPÖ",
+    "prozent": 38.5,
+    "farbe": "#0056A3"
+   },
+   {
+    "partei": "ÖVP",
+    "prozent": 19.0,
+    "farbe": "#63C3D0"
+   },
+   {
+    "partei": "SPÖ",
+    "prozent": 16.4,
+    "farbe": "#E3000F"
+   },
+   {
+    "partei": "GRÜNE",
+    "prozent": 12.4,
+    "farbe": "#88B626"
+   },
+   {
+    "partei": "NEOS",
+    "prozent": 6.2,
+    "farbe": "#E84188"
+   },
+   {
+    "partei": "KPÖ",
+    "prozent": 3.0,
+    "farbe": "#B71C1C"
+   }
+  ]
+ },
+ "deutschland": {
+  "stand": "18.12.2026",
+  "quelle": "PolitPro-Wahltrend",
+  "skala": 30,
+  "eintraege": [
+   {
+    "partei": "AfD",
+    "prozent": 27.8,
+    "farbe": "#009EE0"
+   },
+   {
+    "partei": "CDU/CSU",
+    "prozent": 19.6,
+    "farbe": "#B8BCC4"
+   },
+   {
+    "partei": "GRÜNE",
+    "prozent": 15.1,
+    "farbe": "#64A12D"
+   },
+   {
+    "partei": "SPD",
+    "prozent": 13.9,
+    "farbe": "#E3000F"
+   },
+   {
+    "partei": "LINKE",
+    "prozent": 10.0,
+    "farbe": "#BE3075"
+   },
+   {
+    "partei": "SONST.",
+    "prozent": 6.7,
+    "farbe": "#8A93A6"
+   },
+   {
+    "partei": "FDP",
+    "prozent": 3.7,
+    "farbe": "#FFED00"
+   },
+   {
+    "partei": "BSW",
+    "prozent": 3.2,
+    "farbe": "#7A1F3D"
+   }
+  ]
+ }
+}
